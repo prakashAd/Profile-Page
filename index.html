@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Avenger - Group Profile</title>
+</head>
+
+<!-- Replace every [SQUARE BRACKET] text with your group's real information. -->
+
+<body bgcolor="#eef2f7" style="margin:0; font-family: Arial, Helvetica, sans-serif;">
+
+<!-- ===== HEADER ===== -->
+<table width="100%" cellpadding="25" cellspacing="0" bgcolor="#1f3a5f">
+  <tr>
+    <td align="center">
+      <font color="#ffffff" size="7"><b>Team Avenger</b></font><br>
+      <font color="#cfe0f5" size="4"><i>Existence for mankind</i></font>
+    </td>
+  </tr>
+</table>
+
+<!-- ===== NAVIGATION BAR ===== -->
+<table width="100%" cellpadding="12" cellspacing="0" bgcolor="#2e5a88">
+  <tr align="center">
+    <td><a href="index.html"><font color="#ffffff"><b>Home</b></font></a></td>
+    <td><a href="member1.html"><font color="#ffffff"><b>Prakash</b></font></a></td>
+    <td><a href="member2.html"><font color="#ffffff"><b>Madhav</b></font></a></td>
+    <td><a href="member3.html"><font color="#ffffff"><b>Dinesh</b></font></a></td>
+    <td><a href="#contributions"><font color="#ffffff"><b>Contributions</b></font></a></td>
+  </tr>
+</table>
+
+<!-- ===== MAIN CONTENT ===== -->
+<table width="90%" align="center" cellpadding="20" cellspacing="0" bgcolor="#ffffff">
+
+  <!-- About the group -->
+  <tr>
+    <td colspan="2">
+      <h1><font color="#1f3a5f">About Our Group</font></h1>
+      <hr>
+      <p>
+        We are <b>Team Avenger</b>, a group of <b>3</b> students at
+        <a href="https://www.kcg.edu/" target="_blank">The Kyoto college of Informatics for Graduate Studies (KCGI)</a>.
+        [Write 2-3 sentences about your group: what you study, how you met, what you want to achieve.]
+      </p>
+      <p>
+        This website was built using only HTML tags covered in Lectures 1 to 5:
+        <mark>tables</mark>, <mark>lists</mark>, <mark>hyperlinks</mark>, <mark>images</mark>,
+        <mark>iframes</mark>, and <mark>audio/video</mark> elements.
+      </p>
+    </td>
+  </tr>
+
+  <!-- Group photo + group video -->
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Our Group Photo</h3>
+      <img src="media/photos/group.jpg" alt="Group photo of Team Avenger" width="420" border="0">
+      <br><small><i>[Caption: where and when the photo was taken]</i></small>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Group Introduction Video</h3>
+      <video width="420" controls>
+        <source src="media/video/group-intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </td>
+  </tr>
+
+  <!-- Team members table -->
+  <tr>
+    <td colspan="2">
+      <h2><font color="#1f3a5f">Meet the Team</font></h2>
+      <table width="100%" border="1" cellpadding="12" cellspacing="0" bordercolor="#c9d6e6">
+        <tr bgcolor="#1f3a5f">
+          <th><font color="#ffffff">Photo</font></th>
+          <th><font color="#ffffff">Name</font></th>
+          <th><font color="#ffffff">Role</font></th>
+          <th><font color="#ffffff">From</font></th>
+          <th><font color="#ffffff">Profile</font></th>
+        </tr>
+        <tr align="center">
+          <td><img src="media/photos/member1.jpg" alt="[Member 1 Name]" width="90" height="90"></td>
+          <td><b>[Member 1 Name]</b></td>
+          <td>Team Leader</td>
+          <td>[City, Country]</td>
+          <td><a href="member1.html">View Profile &raquo;</a></td>
+        </tr>
+        <tr align="center" bgcolor="#f5f8fc">
+          <td><img src="media/photos/member2.jpg" alt="[Member 2 Name]" width="90" height="90"></td>
+          <td><b>[Member 2 Name]</b></td>
+          <td>Member</td>
+          <td>[City, Country]</td>
+          <td><a href="member2.html">View Profile &raquo;</a></td>
+        </tr>
+        <tr align="center">
+          <td><img src="media/photos/member3.jpg" alt="[Member 3 Name]" width="90" height="90"></td>
+          <td><b>[Member 3 Name]</b></td>
+          <td>Member</td>
+          <td>[City, Country]</td>
+          <td><a href="member3.html">View Profile &raquo;</a></td>
+        </tr>
+        <!-- Delete this row if your group has only 3 members -->
+        <tr align="center" bgcolor="#f5f8fc">
+          <td><img src="media/photos/member4.jpg" alt="[Member 4 Name]" width="90" height="90"></td>
+          <td><b>[Member 4 Name]</b></td>
+          <td>Member</td>
+          <td>[City, Country]</td>
+          <td><a href="member4.html">View Profile &raquo;</a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Where we study (Google Map) -->
+  <tr>
+    <td colspan="2">
+      <h2><font color="#1f3a5f">Where We Study</font></h2>
+      <p><b>The Kyoto College of Informatics for Graduate Studies</b> &ndash; [campus address]</p>
+      <iframe
+        src="https://www.google.com/maps?q=The+Kyoto+College+of+Informatics+for+Graduate+Studies&output=embed"
+        width="100%" height="350" style="border:0;" allowfullscreen loading="lazy"
+        title="Map of KCGI"></iframe>
+    </td>
+  </tr>
+
+  <!-- Contributions -->
+  <tr>
+    <td colspan="2">
+      <h2 id="contributions"><font color="#1f3a5f">Member Contributions</font></h2>
+      <table width="100%" border="1" cellpadding="10" cellspacing="0" bordercolor="#c9d6e6">
+        <tr bgcolor="#1f3a5f">
+          <th><font color="#ffffff">Member</font></th>
+          <th><font color="#ffffff">Contribution</font></th>
+          <th><font color="#ffffff">Share</font></th>
+        </tr>
+        <tr>
+          <td>Prakash (Leader)</td>
+          <td>
+            <ul>
+              <li> Designed the homepage layout</li>
+              <li> Uploaded the project to GitHub Pages</li>
+            </ul>
+          </td>
+          <td align="center">[25%]</td>
+        </tr>
+        <tr bgcolor="#f5f8fc">
+          <td>Madhav</td>
+          <td><ul><li> Conducted research on web development technologies</li></ul></td>
+          <td align="center">[25%]</td>
+        </tr>
+        <tr>
+          <td>Dinesh</td>
+          <td><ul><li> Created the project documentation</li></ul></td>
+          <td align="center">[25%]</td>
+        </tr>
+       
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!-- ===== FOOTER ===== -->
+<table width="100%" cellpadding="18" cellspacing="0" bgcolor="#1f3a5f">
+  <tr>
+    <td align="center">
+      <font color="#cfe0f5">
+        &copy; 2026 Team [GROUP NAME] &middot; Kyoto Computer Gakuin &middot;
+        Contact: <a href="mailto:[leader email]"><font color="#ffffff">[leader email]</font></a>
+      </font>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
